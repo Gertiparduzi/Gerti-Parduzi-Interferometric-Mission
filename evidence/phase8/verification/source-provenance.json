@@ -1,0 +1,203 @@
+{
+  "all_fingerprints_found": true,
+  "entries": [
+    {
+      "path": "main.py",
+      "sha256": "a94ceebe163167e3c49736101fd868dd19f1ce8484da89c8cda3b8a01a2c7bbd",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "355adee126cff1ab9c4d2ece368e25042b542b7f"
+      ]
+    },
+    {
+      "path": "src/advanced_experiments.py",
+      "sha256": "1579e689f44acef8512f2bfc91eb6ead792af4353499e7656f88e2a66f01abab",
+      "studies": [
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "6d9e52e26054bb8788bf2d9541bcd84db70ef0b9"
+      ]
+    },
+    {
+      "path": "src/advanced_experiments.py",
+      "sha256": "ceb7b89fc6cce1c65053c2f1ea4c89c27ccca69b25b6ed324470833b4f2e69fa",
+      "studies": [
+        "pilot",
+        "confirmation"
+      ],
+      "matching_commits": [
+        "cbcaf1c0832ac92db46599d3b2e1c532416a72d5"
+      ]
+    },
+    {
+      "path": "src/advanced_optimization.py",
+      "sha256": "1c6fcc7a2a3a6fd6184a796c6611eb01519b0f8d28126cd3c787fcab116cbaf1",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "d2bae9eb9bb0ef86bfd28e226db667bb9fdcadd1"
+      ]
+    },
+    {
+      "path": "src/chromosome.py",
+      "sha256": "e16beef30b87441b9e924040ee32feb5306d825c4027eb0409eb05ad5a72fdaa",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "7564c0858e656a9663478f6a76346e1f30473532"
+      ]
+    },
+    {
+      "path": "src/differential_evolution.py",
+      "sha256": "30f8ae1d53a8ba40f05762d390365b201f2a139780badaa240ce87b1b860315f",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "355adee126cff1ab9c4d2ece368e25042b542b7f"
+      ]
+    },
+    {
+      "path": "src/evaluator.py",
+      "sha256": "563d186394879db8fd0347804f131b6313cbdc4d26e69cf93996f5bbdc5f0585",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "6c5b3e76a6f55b28429026b76f108f788c5e9d9e"
+      ]
+    },
+    {
+      "path": "src/experiments.py",
+      "sha256": "1895640eac537cf89a49a6c3a6f8c90705f7b167e05d649a5e802a95b3d00ede",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "355adee126cff1ab9c4d2ece368e25042b542b7f"
+      ]
+    },
+    {
+      "path": "src/formation_diagnostics.py",
+      "sha256": "9209dfab110b213728c5b6fbbbdd066cd2d61e1acbd61d5dab0fb739e1550786",
+      "studies": [
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "6d9e52e26054bb8788bf2d9541bcd84db70ef0b9"
+      ]
+    },
+    {
+      "path": "src/genetic_algorithm.py",
+      "sha256": "e3c4e97880b52e4324b0fd6b6f4123d43f61806a4bef165a15f6cf95d8711f63",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "2c45315882713502c8d2d61b165d71d491312528"
+      ]
+    },
+    {
+      "path": "src/hybrid_optimization.py",
+      "sha256": "c4d0fa5198b8c2888a8728a9aefe2908b9434c76f9b14455c7d60c8df23e6f38",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "0c9b400522317b1e6f88946f3831c7d9cf318e77"
+      ]
+    },
+    {
+      "path": "src/initialization_study.py",
+      "sha256": "5452fd331d0f4d4b90cf3ab7246dadc5d41b85a5c1ff9a709cab488411f593a5",
+      "studies": [
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "6d9e52e26054bb8788bf2d9541bcd84db70ef0b9"
+      ]
+    },
+    {
+      "path": "src/optimization.py",
+      "sha256": "81172c0f53f685eb0160a12a92422adddbfa698e7545b1049e129cf6dd1d7efc",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "d18561a37417ebc7abb016a025e819b4adc80027"
+      ]
+    },
+    {
+      "path": "src/phase7_reporting.py",
+      "sha256": "6ab8f8c48af6d7855f822ffad23b7f8af0792d0e000ecc70435f788a3589ef30",
+      "studies": [
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "6d9e52e26054bb8788bf2d9541bcd84db70ef0b9"
+      ]
+    },
+    {
+      "path": "src/random_search.py",
+      "sha256": "5853a86d66bba310f910c2583ca0beff6c7f9972d2e9967454beb205090dbc77",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "d18561a37417ebc7abb016a025e819b4adc80027"
+      ]
+    },
+    {
+      "path": "src/stm_initialization.py",
+      "sha256": "9b80c0dfd748aee0110609c0c6198cf5be80cab740ac2c4958822f5f75e1e478",
+      "studies": [
+        "pilot",
+        "confirmation",
+        "extended-intermediate",
+        "extended-hard"
+      ],
+      "matching_commits": [
+        "178c5619b38c58684c216843504001299e2ba3a3"
+      ]
+    }
+  ]
+}

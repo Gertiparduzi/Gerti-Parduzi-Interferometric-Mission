@@ -1,0 +1,10 @@
+[
+  {
+    "grid_size": 11,
+    "scipy_auto_method": "fft"
+  },
+  {
+    "grid_size": 21,
+    "scipy_auto_method": "fft"
+  }
+]

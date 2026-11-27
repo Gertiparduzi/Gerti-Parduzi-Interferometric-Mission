@@ -1,0 +1,16 @@
+{
+  "source": "User attachment dated 2026-11-23; reported by the user, not executed by the Phase 8 cloud session",
+  "phase": 7,
+  "tests": 126,
+  "result": "OK",
+  "python": "3.12.7",
+  "system": "Windows 11",
+  "conda_environment": "interferometric-mission",
+  "fitness": {
+    "beginner": -0.14285714285714285,
+    "intermediate": -1.7233789411064842,
+    "hard": -1.3723973825104105
+  },
+  "direct_esa_agreement": true,
+  "new_phase8_windows_run": false
+}

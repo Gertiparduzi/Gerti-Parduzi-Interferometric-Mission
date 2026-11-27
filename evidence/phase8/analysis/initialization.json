@@ -1,0 +1,134 @@
+[
+  {
+    "instance": "beginner",
+    "method": "stm",
+    "samples": 300,
+    "seeds": [
+      901,
+      902,
+      903
+    ],
+    "negative_count": 300,
+    "negative_fraction": 1.0,
+    "best": -0.14285714285714285,
+    "mean": -0.12040816326530612,
+    "median": -0.12471655328798185,
+    "sample_std": 0.015343049215430862,
+    "mean_survivors": [
+      5,
+      5,
+      5
+    ],
+    "all_survive_count": 300
+  },
+  {
+    "instance": "beginner",
+    "method": "uniform",
+    "samples": 300,
+    "seeds": [
+      901,
+      902,
+      903
+    ],
+    "negative_count": 0,
+    "negative_fraction": 0.0,
+    "best": -0.0,
+    "mean": 0.0,
+    "median": -0.0,
+    "sample_std": 0.0,
+    "mean_survivors": [
+      5,
+      0.03666666666666667,
+      0.023333333333333334
+    ],
+    "all_survive_count": 0
+  },
+  {
+    "instance": "hard",
+    "method": "stm",
+    "samples": 300,
+    "seeds": [
+      901,
+      902,
+      903
+    ],
+    "negative_count": 300,
+    "negative_fraction": 1.0,
+    "best": -1.0130874479476502,
+    "mean": -0.8549752131667658,
+    "median": -0.8560380725758477,
+    "sample_std": 0.05589248779243795,
+    "mean_survivors": [
+      40,
+      40,
+      40
+    ],
+    "all_survive_count": 300
+  },
+  {
+    "instance": "hard",
+    "method": "uniform",
+    "samples": 300,
+    "seeds": [
+      901,
+      902,
+      903
+    ],
+    "negative_count": 0,
+    "negative_fraction": 0.0,
+    "best": -0.0,
+    "mean": 0.0,
+    "median": -0.0,
+    "sample_std": 0.0,
+    "mean_survivors": [
+      40,
+      0.01,
+      0
+    ],
+    "all_survive_count": 0
+  },
+  {
+    "instance": "intermediate",
+    "method": "stm",
+    "samples": 300,
+    "seeds": [
+      901,
+      902,
+      903
+    ],
+    "negative_count": 300,
+    "negative_fraction": 1.0,
+    "best": -1.2046400951814396,
+    "mean": -1.034031330557208,
+    "median": -1.0374776918500892,
+    "sample_std": 0.07156325718889957,
+    "mean_survivors": [
+      40,
+      40,
+      40
+    ],
+    "all_survive_count": 300
+  },
+  {
+    "instance": "intermediate",
+    "method": "uniform",
+    "samples": 300,
+    "seeds": [
+      901,
+      902,
+      903
+    ],
+    "negative_count": 4,
+    "negative_fraction": 0.013333333333333334,
+    "best": -0.001784651992861392,
+    "mean": -2.379535990481856e-05,
+    "median": -0.0,
+    "sample_std": 0.00020503744006420454,
+    "mean_survivors": [
+      40,
+      0.14666666666666667,
+      0.11
+    ],
+    "all_survive_count": 0
+  }
+]

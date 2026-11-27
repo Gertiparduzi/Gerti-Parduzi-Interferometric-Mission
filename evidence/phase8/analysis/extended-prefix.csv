@@ -1,0 +1,7 @@
+study,instance,solver,seed,prefix_budget,final_budget,prefix_fitness,final_fitness,additional_calls,absolute_gain,substantive_gain,source
+extended-intermediate,intermediate,stm-local,404,10000,50000,-1.6853063652587745,-1.6853063652587745,40000,0.0,False,extended-intermediate/intermediate-stm-local-seed404-budget50000.json
+extended-intermediate,intermediate,stm-local,505,10000,50000,-1.6389054134443783,-1.710291493158834,40000,0.07138607971445565,True,extended-intermediate/intermediate-stm-local-seed505-budget50000.json
+extended-intermediate,intermediate,stm-local,606,10000,50000,-1.6745984533016063,-1.7233789411064842,40000,0.04878048780487787,True,extended-intermediate/intermediate-stm-local-seed606-budget50000.json
+extended-hard,hard,stm-local,404,10000,50000,-1.3533610945865555,-1.3533610945865555,40000,0.0,False,extended-hard/hard-stm-local-seed404-budget50000.json
+extended-hard,hard,stm-local,505,10000,50000,-1.3569303985722783,-1.3723973825104105,40000,0.015466983938132284,True,extended-hard/hard-stm-local-seed505-budget50000.json
+extended-hard,hard,stm-local,606,10000,50000,-1.330755502676978,-1.330755502676978,40000,0.0,False,extended-hard/hard-stm-local-seed606-budget50000.json
