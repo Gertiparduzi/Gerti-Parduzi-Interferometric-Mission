@@ -102,11 +102,21 @@ def write_run(path: Path, record: dict[str, Any]) -> None:
 
 
 def summarize_runs(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Summarize homogeneous repetitions; reject silently mixed experiments."""
     groups: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
     for record in records:
         groups[(record["instance"], record["solver"])].append(record)
     summary = []
     for (instance, solver), group in groups.items():
+        fields = ('evaluations', 'max_evaluations', 'parameters', 'stage',
+                  'source_commit', 'source_sha256', 'initialization', 'boundary_repair')
+        signatures = {json.dumps({key: r.get(key) for key in fields}, sort_keys=True,
+                                 allow_nan=False) for r in group}
+        if len(signatures) != 1:
+            raise ValueError(f'Mixed budgets/settings/stages for {instance}/{solver}.')
+        seeds = [r['seed'] for r in group if 'seed' in r]
+        if len(seeds) != len(set(seeds)):
+            raise ValueError(f'Duplicate seed for {instance}/{solver}.')
         scores = [record["best_fitness"] for record in group]
         summary.append({
             "instance": instance, "solver": solver, "runs": len(group),
@@ -130,7 +140,21 @@ def history_curve(record: dict[str, Any]) -> np.ndarray:
     return values[np.searchsorted(indexes, evaluations, side="right") - 1]
 
 
+def comparison_design(records):
+    """Return a shared budget and seed set, or reject a misleading plot design."""
+    summarize_runs(records)
+    groups = defaultdict(list)
+    for record in records:
+        groups[(record['instance'], record['solver'])].append(record['seed'])
+    budgets = {record['evaluations'] for record in records}
+    seeds = {tuple(sorted(group)) for group in groups.values()}
+    if len(budgets) != 1 or len(seeds) != 1:
+        raise ValueError('Comparison requires equal budgets and matched seeds.')
+    return budgets.pop(), seeds.pop()
+
+
 def plot_progress(records: list[dict[str, Any]], output: Path) -> None:
+    comparison_design(records)
     import matplotlib
     matplotlib.use("Agg")
     from matplotlib import pyplot as plt
@@ -170,6 +194,8 @@ def compare(
         raise ValueError("seeds must be a nonempty list of distinct nonnegative integers.")
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
+    if (output / 'metadata.json').exists():
+        raise ValueError('Output already contains an experiment. Choose a new directory.')
     metadata: dict[str, Any] = {
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
         "instances": instances, "seeds": seeds, "algorithms": algorithms,

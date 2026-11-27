@@ -29,7 +29,8 @@ class STMGeometry:
         self.margin = real_parameter(margin, "margin", 0.01, 0.999999)
         self.inflation_factor = real_parameter(inflation_factor, "inflation_factor", 0.01, 100.0)
         raw = np.asarray(stms)
-        if raw.shape != (3, 6, 6) or raw.dtype.kind not in "iuf":
+        if (raw.shape != (3, 6, 6) or raw.dtype.kind not in "iuf" or
+                any(isinstance(v, (bool, np.bool_)) for v in np.asarray(stms, dtype=object).flat)):
             raise ValueError("stms must be a real (3, 6, 6) array.")
         self.stms = np.array(raw, dtype=float, copy=True)
         if not np.all(np.isfinite(self.stms)):
@@ -65,7 +66,8 @@ class STMGeometry:
     @staticmethod
     def _rows(values):
         raw = np.asarray(values)
-        if raw.ndim != 2 or raw.shape[1] != 6 or raw.shape[0] == 0 or raw.dtype.kind not in "iuf":
+        if (raw.ndim != 2 or raw.shape[1] != 6 or raw.shape[0] == 0 or raw.dtype.kind not in "iuf" or
+                any(isinstance(v, (bool, np.bool_)) for v in np.asarray(values, dtype=object).flat)):
             raise ValueError("Satellite coordinates must be a nonempty real (N, 6) array.")
         rows = np.array(raw, dtype=float, copy=True)
         if not np.all(np.isfinite(rows)):

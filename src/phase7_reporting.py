@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np
 
 from src.evaluator import ESAEvaluator
-from src.experiments import history_curve, write_json, write_run
+from src.experiments import comparison_design, history_curve, write_json, write_run
 from src.formation_diagnostics import PLANES, observe_formation
 
 
@@ -104,6 +104,7 @@ def make_plots(root):
     records = load_runs(root / 'confirmation')
     if not records:
         raise ValueError('No confirmation records to plot.')
+    budget, seeds = comparison_design(records)
     plt.rcParams.update({'font.size': 10, 'axes.spines.top': False,
                          'axes.spines.right': False, 'pdf.fonttype': 42})
     figure, axes = plt.subplots(3, 1, figsize=(11.5, 10.5), sharex=True)
@@ -126,7 +127,8 @@ def make_plots(root):
     axes[-1].set_xlabel('Counted objective evaluations (initialization included)')
     handles, labels = axes[0].get_legend_handles_labels()
     figure.legend(handles, labels, loc='lower center', ncol=4, frameon=False, bbox_to_anchor=(.5, .005))
-    figure.suptitle('Phase 7 confirmation: median over seeds 101, 202, 303\nShading: seed range for hybrid and local search', fontsize=13)
+    figure.suptitle(f"Phase 7 confirmation: median over seeds {', '.join(map(str, seeds))}\n"
+                   'Shading: seed range for hybrid and local search', fontsize=13)
     figure.tight_layout(rect=(0, .07, 1, .95))
     _save_plot(figure, output, 'convergence', plt)
 
@@ -139,7 +141,7 @@ def make_plots(root):
             ax.plot([index - .25, index + .25], [np.median(values)] * 2, color=COLORS[variant], lw=2.5)
         ax.set_xticks(range(len(variants)), [LABELS[v] for v in variants], rotation=55, ha='right')
         ax.set_title(instance.capitalize(), fontweight='bold')
-        ax.set_ylabel('Final fitness at 10,000 evaluations')
+        ax.set_ylabel(f'Final fitness at {budget:,} evaluations (lower is better)')
         ax.grid(axis='y', alpha=.2)
     figure.suptitle('Equal-budget comparison: each dot is one real seed; bars show medians', fontsize=13)
     figure.tight_layout()
