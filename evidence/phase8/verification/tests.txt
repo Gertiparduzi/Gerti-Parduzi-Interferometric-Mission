@@ -136,6 +136,7 @@ test_export_reload_and_direct_verification_for_all_winners (test_phase7_reportin
 test_invalid_experiment_axes_rejected_before_running (test_phase7_reporting.TestPhase7Reporting.test_invalid_experiment_axes_rejected_before_running) ... ok
 test_mismatched_saved_vector_is_rejected (test_phase7_reporting.TestPhase7Reporting.test_mismatched_saved_vector_is_rejected) ... ok
 test_check_and_import_preserve_staged_untracked_files_and_protected_refs (test_phase8_delivery.TestPhase8Delivery.test_check_and_import_preserve_staged_untracked_files_and_protected_refs) ... ok
+test_checkout_with_windows_autocrlf_preserves_pinned_bytes (test_phase8_delivery.TestPhase8Delivery.test_checkout_with_windows_autocrlf_preserves_pinned_bytes) ... ok
 test_phase7_and_main_branches_are_protected (test_phase8_delivery.TestPhase8Delivery.test_phase7_and_main_branches_are_protected) ... ok
 test_wrong_checkout_head_is_rejected_before_import (test_phase8_delivery.TestPhase8Delivery.test_wrong_checkout_head_is_rejected_before_import) ... ok
 test_exact_budget_bounds_and_best_observed_candidate (test_random_search.TestRandomSearch.test_exact_budget_bounds_and_best_observed_candidate) ... ok
@@ -155,6 +156,6 @@ test_seed_reproducibility (test_stm_initialization.TestSTMGeometry.test_seed_rep
 test_whitening_and_inverse_residuals (test_stm_initialization.TestSTMGeometry.test_whitening_and_inverse_residuals) ... ok
 
 ----------------------------------------------------------------------
-Ran 145 tests in 9.662s
+Ran 146 tests in 8.720s
 
 OK

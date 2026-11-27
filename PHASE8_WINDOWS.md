@@ -51,7 +51,7 @@ Python 3.12.7 në Windows është versioni i raportuar nga ti; verifikimet e rej
 conda env update -n interferometric-mission -f environment.yml
 ```
 
-Mos përdor eksportin `environment-linux-explicit.txt` në Windows. Faza 8 ruan `environment.yml` të pandryshuar. `verification/environment-linux-explicit.txt` është për Linux dhe fillon me marker-in e saktë `@EXPLICIT`.
+Mos përdor eksportin `environment-linux-explicit.txt` në Windows. Faza 8 ruan `environment.yml` të pandryshuar. `.gitattributes` ruan byte-t e skedarëve gjatë checkout-it edhe kur `core.autocrlf=true`; nuk ke nevojë të ndryshosh konfigurimin global të Git-it. `verification/environment-linux-explicit.txt` është për Linux dhe fillon me marker-in e saktë `@EXPLICIT`.
 
 ## 4. Testet dhe kandidatët
 
@@ -60,7 +60,7 @@ conda run -n interferometric-mission python -m unittest discover -s tests -v
 conda run -n interferometric-mission python -m src.final_verification --all-runs --output results/phase8-windows-verification.json
 ```
 
-Priten **145 teste OK**. Verifikimi i plotë kontrollon 412 skedarë të mbrojtur, tre fituesit dhe 171 kandidatët historikë: 177 thirrje ESA, pa optimizim. Për kontrollin më të shkurtër hiqe `--all-runs`; ai bën vetëm 6 thirrje. `passed: true` dhe lista `errors: []` tregojnë sukses.
+Priten **146 teste OK**. Verifikimi i plotë kontrollon 412 skedarë të mbrojtur, tre fituesit dhe 171 kandidatët historikë: 177 thirrje ESA, pa optimizim. Për kontrollin më të shkurtër hiqe `--all-runs`; ai bën vetëm 6 thirrje. `passed: true` dhe lista `errors: []` tregojnë sukses.
 
 | Instanca | Fitness i pandryshuar |
 |---|---:|

@@ -74,6 +74,20 @@ class TestPhase8Delivery(unittest.TestCase):
             with self.subTest(branch=branch), self.assertRaisesRegex(ValueError, 'protected'):
                 integrate(self.repo, self.bundle, self.destination, base_commit=self.base, branch=branch)
 
+    def test_checkout_with_windows_autocrlf_preserves_pinned_bytes(self):
+        attributes = Path(__file__).resolve().parents[1] / '.gitattributes'
+        (self.repo / '.gitattributes').write_bytes(attributes.read_bytes())
+        expected = {'vector.json': b'[1.0, 2.0]\n', 'sample.csv': b'a,b\r\n1,2\r\n',
+                    'official.py': b'VALUE = 1\n'}
+        for name, data in expected.items():
+            (self.repo / name).write_bytes(data)
+        git(self.repo, 'add', '.')
+        git(self.repo, 'commit', '-m', 'preserve exact artifact bytes')
+        git(self.repo, 'config', 'core.autocrlf', 'true')
+        git(self.repo, 'worktree', 'add', '--detach', str(self.destination), 'HEAD')
+        for name, data in expected.items():
+            self.assertEqual((self.destination / name).read_bytes(), data)
+
 
 if __name__ == '__main__':
     unittest.main()

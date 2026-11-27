@@ -4,7 +4,7 @@
 
 ## Rezultati i verifikimit
 
-- **126 testet ekzistuese kaluan para ndryshimeve; 145 teste kalojnë pas fazës 8**, përfshirë 19 teste të reja. Ekzekutimi i ri është Linux/Python 3.12.15.
+- **126 testet ekzistuese kaluan para ndryshimeve; 146 teste kalojnë pas fazës 8**, përfshirë 20 teste të reja. Ekzekutimi i ri është Linux/Python 3.12.15.
 - **412 skedarë të mbrojtur mbetën identikë në bytes**: evidenca e fazës 7, evaluatori dhe licencat ESA, konfigurimi dhe `environment.yml`.
 - Të **171 kandidatët historikë** përputhen saktësisht me rivlerësimin direkt ESA. Tre fituesit përputhen edhe wrapper↔UDP↔vlerë e ruajtur.
 - Kontrolli i plotë prodhoi **177 thirrje zyrtare verifikimi, zero thirrje optimizimi**. Testet kanë thirrjet e tyre të veçanta; këto nuk paraqiten si pjesë e këtij numërimi.
@@ -31,6 +31,7 @@ SHA256-të e tre kromozomeve janë të njëjta me fazën 7. Raporti i hollësish
 | Grafikët e vjetër | Etiketat e fiksuara “10,000” dhe “101,202,303” zëvendësohen nga buxheti/seed-et reale, me kontroll të përputhjes. Figurat e arkivuara të fazës 7 mbeten të pandryshuara. |
 | JSON dhe evidenca | Ngarkuesi i ri refuzon çelësa të dyfishtë, NaN/Infinity, vektorë të ndryshëm, histori jo konsistente, run-e të munguar dhe source mismatch. Çdo skedar shkruhet atomikisht nga `write_json`; çifti record/vector nuk është transaksion i përbashkët, ndaj kontrollohet në lexim. |
 | Riprodhueshmëria | Fingerprint-et për 16 versione burimesh historike u gjetën të gjitha në Git. Eksporti i ri Linux ka marker-in `@EXPLICIT`; eksporti historik ruhet i pandryshuar. |
+| Fundet e rreshtave në Git | `.gitattributes` çaktivizon konvertimin automatik LF/CRLF. Testi me `core.autocrlf=true` ruan byte-t e JSON, CSV dhe burimeve Python. |
 | Integrimi | U ripërdor integruesi ekzistues me një parametër për branch-in burim. Hyrja e fazës 8 kontrollon HEAD-in e fazës 7 dhe krijon vetëm worktree/branch të ri. Testet me Git real ruajnë staged/untracked files dhe branch-et e mbrojtura. |
 
 ## Analiza dhe artefaktet
