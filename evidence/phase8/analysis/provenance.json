@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "phase7_commit": "34f6364ca41ca04f05e82c0e2e6bfa14cb282e74",
+  "input_integrity": {
+    "passed": true,
+    "checked_files": 412,
+    "errors": [],
+    "phase7_commit": "34f6364ca41ca04f05e82c0e2e6bfa14cb282e74"
+  },
+  "optimization_runs": 171,
+  "historical_search_calls": 1182000,
+  "historical_run_recheck_calls": 126,
+  "historical_initialization_calls": 1800,
+  "new_objective_calls": 0,
+  "tie_tolerance": 1e-12,
+  "statistics": "Sample SD (n-1). Mean history is the discrete average over evaluations 1..B.",
+  "targets": "Retrospective Phase 8 descriptive targets, not optimization stopping rules. Unreached runs are censored at B.",
+  "timing": "Historical Linux wall times; advanced includes geometry setup; excludes ESA initialization and post-search checks. No Windows speed claim.",
+  "limitations": [
+    "3 confirmation seeds; 2 pilot seeds; descriptive evidence, no significance claim.",
+    "Extended and confirmation use different seeds. Extended-prefix comparisons pair checkpoints within each extended trajectory only.",
+    "GA/DE advanced variants change operators as well as initialization.",
+    "STM random vs uniform random isolates the sampling strategy.",
+    "Lifetime RSS is not per-run memory; no RSS algorithm ranking.",
+    "Previous baseline stays in its own 2000-call cohort."
+  ],
+  "studies": {
+    "previous-baseline": {
+      "instances": [
+        "beginner",
+        "intermediate",
+        "hard"
+      ],
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "budget": 2000,
+      "metadata_sha256": "a9e22d1547d1002248822c50a805e0e743291dfe3332f19c80b1eca0a1c676b4",
+      "environment": {
+        "python": "3.12.15",
+        "executable": "/tmp/mission-conda/bin/python",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "packages": {
+          "numpy": {
+            "status": "ok",
+            "version": "1.26.4"
+          },
+          "scipy": {
+            "status": "ok",
+            "version": "1.14.1"
+          },
+          "matplotlib": {
+            "status": "ok",
+            "version": "3.9.2"
+          },
+          "pillow": {
+            "status": "ok",
+            "version": "10.4.0"
+          },
+          "heyoka": {
+            "status": "ok",
+            "version": "3.2.0"
+          },
+          "pygmo": {
+            "status": "ok",
+            "version": "2.19.6"
+          }
+        },
+        "all_imports_ok": true,
+        "reference_api_compatible": true
+      }
+    },
+    "pilot": {
+      "instances": [
+        "beginner",
+        "intermediate",
+        "hard"
+      ],
+      "seeds": [
+        11,
+        22
+      ],
+      "budget": 1500,
+      "metadata_sha256": "2f3f62301ff9532bff1ed18a113b09ddb266630a62ac37fdc15cf79d693095b4",
+      "environment": {
+        "python": "3.12.15",
+        "executable": "/workspace/scratch/cef4f11b88bb/mission/../mission-conda/bin/python",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "packages": {
+          "numpy": {
+            "status": "ok",
+            "version": "1.26.4"
+          },
+          "scipy": {
+            "status": "ok",
+            "version": "1.14.1"
+          },
+          "matplotlib": {
+            "status": "ok",
+            "version": "3.9.2"
+          },
+          "pillow": {
+            "status": "ok",
+            "version": "10.4.0"
+          },
+          "heyoka": {
+            "status": "ok",
+            "version": "3.2.0"
+          },
+          "pygmo": {
+            "status": "ok",
+            "version": "2.19.6"
+          }
+        },
+        "all_imports_ok": true,
+        "reference_api_compatible": true
+      }
+    },
+    "confirmation": {
+      "instances": [
+        "beginner",
+        "intermediate",
+        "hard"
+      ],
+      "seeds": [
+        101,
+        202,
+        303
+      ],
+      "budget": 10000,
+      "metadata_sha256": "ad48468249c4bfad9296eae6ececba02940bf00f283405ddb42b136f84a96aad",
+      "environment": {
+        "python": "3.12.15",
+        "executable": "/workspace/scratch/cef4f11b88bb/mission/../mission-conda/bin/python",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "packages": {
+          "numpy": {
+            "status": "ok",
+            "version": "1.26.4"
+          },
+          "scipy": {
+            "status": "ok",
+            "version": "1.14.1"
+          },
+          "matplotlib": {
+            "status": "ok",
+            "version": "3.9.2"
+          },
+          "pillow": {
+            "status": "ok",
+            "version": "10.4.0"
+          },
+          "heyoka": {
+            "status": "ok",
+            "version": "3.2.0"
+          },
+          "pygmo": {
+            "status": "ok",
+            "version": "2.19.6"
+          }
+        },
+        "all_imports_ok": true,
+        "reference_api_compatible": true
+      }
+    },
+    "extended-intermediate": {
+      "instances": [
+        "intermediate"
+      ],
+      "seeds": [
+        404,
+        505,
+        606
+      ],
+      "budget": 50000,
+      "metadata_sha256": "5df791c097edf1d9bb97f4fec34d029d20d6b4ec26701d6b1df10769abda0196",
+      "environment": {
+        "python": "3.12.15",
+        "executable": "/workspace/scratch/cef4f11b88bb/mission/../mission-conda/bin/python",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "packages": {
+          "numpy": {
+            "status": "ok",
+            "version": "1.26.4"
+          },
+          "scipy": {
+            "status": "ok",
+            "version": "1.14.1"
+          },
+          "matplotlib": {
+            "status": "ok",
+            "version": "3.9.2"
+          },
+          "pillow": {
+            "status": "ok",
+            "version": "10.4.0"
+          },
+          "heyoka": {
+            "status": "ok",
+            "version": "3.2.0"
+          },
+          "pygmo": {
+            "status": "ok",
+            "version": "2.19.6"
+          }
+        },
+        "all_imports_ok": true,
+        "reference_api_compatible": true
+      }
+    },
+    "extended-hard": {
+      "instances": [
+        "hard"
+      ],
+      "seeds": [
+        404,
+        505,
+        606
+      ],
+      "budget": 50000,
+      "metadata_sha256": "3a754cef9ad8150ef0d520e58054afb430e24bbffa110b124ca993e0042bd179",
+      "environment": {
+        "python": "3.12.15",
+        "executable": "/workspace/scratch/cef4f11b88bb/mission/../mission-conda/bin/python",
+        "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+        "packages": {
+          "numpy": {
+            "status": "ok",
+            "version": "1.26.4"
+          },
+          "scipy": {
+            "status": "ok",
+            "version": "1.14.1"
+          },
+          "matplotlib": {
+            "status": "ok",
+            "version": "3.9.2"
+          },
+          "pillow": {
+            "status": "ok",
+            "version": "10.4.0"
+          },
+          "heyoka": {
+            "status": "ok",
+            "version": "3.2.0"
+          },
+          "pygmo": {
+            "status": "ok",
+            "version": "2.19.6"
+          }
+        },
+        "all_imports_ok": true,
+        "reference_api_compatible": true
+      }
+    }
+  }
+}

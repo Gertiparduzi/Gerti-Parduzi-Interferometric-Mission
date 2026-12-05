@@ -1,0 +1,28 @@
+{
+  "kind": "synthetic optimizer overhead, not ESA fitness or orbital performance",
+  "objective": "sum(x*x)",
+  "stms": "three identity 6x6 matrices",
+  "budget": 400,
+  "seeds": [
+    801,
+    802,
+    803
+  ],
+  "n_satellites": [
+    5,
+    40
+  ],
+  "numpy": "1.26.4",
+  "python": "3.12.15",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "fresh_subprocess_per_repetition": true,
+  "thread_limits": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "total_synthetic_calls": 19200,
+  "official_esa_calls": 0,
+  "timing": "Search only, including validation and synthetic objective; imports/setup excluded.",
+  "memory": "Peak whole fresh-process RSS including NumPy/imports/setup, not optimizer allocations. Null on Windows.",
+  "interpretation": "Two dimensions and small budgets illustrate overhead, not proof of asymptotic order or Windows speed."
+}

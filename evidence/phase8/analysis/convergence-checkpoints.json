@@ -1,0 +1,7670 @@
+[
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.0232004759071981
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.012492563950029746
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.03747769185008923
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.15645449137418205
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.05532421177870315
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.15288518738845924
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.0232004759071981
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.05532421177870315
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.0232004759071981
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.05532421177870315
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.0232004759071981
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.03747769185008923
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 11,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 22,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 33,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 44,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "previous-baseline",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 55,
+    "budget": 2000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.13378684807256236
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8524687685901249
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9631171921475312
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.23081499107674
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.247471743010113
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8905413444378347
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.0083283759666866
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.232004759071981
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.2581796549672812
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8524687685901249
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9417013682331945
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.1534800713860798
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.2129684711481261
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8905413444378347
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9916716240333134
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.0939916716240332
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.1737061273051754
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8524687685901249
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9417013682331945
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.1701368233194525
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.1891731112433077
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8905413444378347
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9845330160618679
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.1213563355145748
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.184414039262344
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8524687685901249
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9417013682331945
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.0035693039857227
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.0202260559190957
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8905413444378347
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9845330160618679
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.0202260559190959
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.0404521118381915
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8524687685901249
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9631171921475312
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.2105889351576442
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.2260559190957763
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8905413444378347
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.0083283759666866
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.1737061273051754
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.2070196311719215
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8524687685901249
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9952409280190362
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.1748958953004163
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.2022605591909579
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8905413444378347
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9702558001189769
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.1261154074955384
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.152290303390839
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8108268887566925
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.014277215942891
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.0285544318857822
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.0285544318857822
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8524687685901249
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9750148720999404
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.0166567519333731
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.0166567519333731
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8524687685901249
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.014277215942891
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.0273646638905414
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.0273646638905414
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.8905413444378347
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -0.9845330160618679
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.0107079119571685
+  },
+  {
+    "study": "pilot",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.0404521118381915
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.934562760261749
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.2070196311719215
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.5044616299821536
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.5544318857822725
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -1.035693039857228
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.2093991671624034
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.4616299821534802
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.5365853658536583
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.934562760261749
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.2070196311719215
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.4556811421772755
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de-fixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.4866151100535396
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -1.035693039857228
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.2141582391433672
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.414039262343843
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de-fixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.4640095181439619
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.934562760261749
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.2070196311719215
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.4402141582391432
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.4568709101725164
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -1.035693039857228
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.17965496728138
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.4402141582391434
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.4937537180249851
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.934562760261749
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.2070196311719215
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.262938726948245
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga-blend",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.2831647828673407
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -1.035693039857228
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.1701368233194527
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.2165377751338489
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga-blend",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.229625223081499
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.934562760261749
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.2070196311719215
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.4687685901249257
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.5020820939916715
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -1.035693039857228
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.2093991671624034
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.4747174301011303
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.5234979179060084
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.934562760261749
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.1451516954193932
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.414039262343843
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.5401546698393815
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -1.035693039857228
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.1713265913146937
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.4687685901249257
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.5234979179060084
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -1.1130279595478882
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.1665675193337297
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.248661511005354
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-mixed",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.248661511005354
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -1.0868530636525877
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.1558596073765615
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.2569898869720404
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-mixed",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.2748364069006546
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -0.934562760261749
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.2165377751338489
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.2605591909577631
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 11,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.2605591909577631
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1,
+    "best_fitness": -1.035693039857228
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 100,
+    "best_fitness": -1.1701368233194527
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1000,
+    "best_fitness": -1.249851279000595
+  },
+  {
+    "study": "pilot",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 22,
+    "budget": 1500,
+    "checkpoint": 1500,
+    "best_fitness": -1.249851279000595
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.02040816326530612
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.047619047619047616
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.047619047619047616
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.047619047619047616
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.006802721088435375
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.12471655328798185
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.11564625850340136
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "beginner",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.14285714285714285
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.012492563950029746
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.012492563950029746
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.012492563950029746
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.012492563950029746
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.012492563950029746
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.012492563950029746
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8215348007138608
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9881023200475907
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.2355740630577037
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2700773349196908
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.347412254610351
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.347412254610351
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8298631766805473
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9547888161808447
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.1856038072575847
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2260559190957765
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.3069601427721595
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3069601427721595
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8679357525282569
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9964306960142773
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.2010707911957168
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.233194527067222
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.349791790600833
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3593099345627602
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8215348007138608
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9845330160618679
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.1284949434860203
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.180844735276621
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.2355740630577037
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.2558001189767996
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8298631766805473
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9547888161808447
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.1261154074955386
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.1558596073765615
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.2212968471148125
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.2712671029149316
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8679357525282569
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9964306960142773
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.1701368233194527
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.1737061273051754
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.2415229030339083
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.2688875669244497
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8215348007138608
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9881023200475907
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.2355740630577037
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2700773349196908
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.2950624628197502
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3259964306960144
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8298631766805473
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9547888161808447
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.1856038072575847
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2260559190957765
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.2641284949434861
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3081499107674004
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8679357525282569
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9964306960142773
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.2010707911957168
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.233194527067222
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.3022010707911957
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3176680547293278
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8215348007138608
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9571683521713266
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.1832242712671028
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.265318262938727
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.3367043426531826
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3521713265913147
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8298631766805473
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.002379535990482
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.1891731112433075
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2593694229625223
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.328375966686496
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3723973825104103
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8679357525282569
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.0261748958953003
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.197501487209994
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2748364069006544
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.3022010707911957
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3093396787626412
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8215348007138608
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9857227840571089
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.016656751933373
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.0404521118381915
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.0428316478286734
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.0428316478286734
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8298631766805473
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9631171921475312
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.0166567519333731
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.0166567519333731
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.0571088637715644
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.0571088637715644
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.8679357525282569
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.9964306960142773
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.0095181439619274
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.0118976799524093
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.0380725758477096
+  },
+  {
+    "study": "confirmation",
+    "instance": "hard",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.0380725758477096
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.0232004759071981
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.05532421177870315
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.1624033313503867
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.1624033313503867
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.03509815585960738
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.06960142772159429
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.14812611540749554
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.30041641879833436
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.05532421177870315
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.12908982748364067
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.19809637120761453
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.27424152290303394
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.0
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -0.001784651992861392
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "random-search",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -0.005353955978584176
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9119571683521714
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.1713265913146937
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.47471743010113
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.5318262938726948
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.6829268292682926
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6829268292682926
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9940511600237953
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.2546103509815585
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.4509220701963117
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.4830458060678169
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.6365258774538964
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6531826293872693
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -1.1760856632956573
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.2427126710291492
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.4782867340868528
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.560380725758477
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.6686496133254014
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "sage",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.7209994051160025
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9119571683521714
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.1713265913146937
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.4711481261154074
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.477096966091612
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.5758477096966093
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.611540749553837
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9940511600237953
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.199881023200476
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.4604402141582393
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.5234979179060084
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.5698988697204046
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.5829863176680545
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -1.1760856632956573
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.1939321832242713
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.4747174301011303
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.5044616299821532
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.5568114217727542
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-de",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.593694229625223
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9119571683521714
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.1713265913146937
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.47471743010113
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.5318262938726948
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.6139202855443189
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6591314693634742
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9940511600237953
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.2546103509815585
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.4509220701963117
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.4830458060678169
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.5615704937537178
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6769779892920882
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -1.1760856632956573
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.2427126710291492
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.4782867340868528
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.560380725758477
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.642474717430101
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-ga",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6769779892920882
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9119571683521714
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.1356335514574658
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.462819750148721
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.5746579417013682
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.6769779892920882
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.7162403331350387
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9940511600237953
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.1213563355145746
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.5353955978584177
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.6020226055919096
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.674598453301606
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6936347412254613
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -1.1760856632956573
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.2569898869720406
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.5020820939916715
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.5746579417013682
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.6412849494348603
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6508030933967877
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9119571683521714
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.2046400951814396
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.2284354550862582
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.261748958953004
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.261748958953004
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 101,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.265318262938727
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -0.9940511600237953
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.199881023200476
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.23081499107674
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2593694229625223
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.2891136228435456
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 202,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.2891136228435456
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1,
+    "best_fitness": -1.1760856632956573
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 100,
+    "best_fitness": -1.1939321832242713
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 1000,
+    "best_fitness": -1.2082093991671625
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2736466389054135
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 5000,
+    "best_fitness": -1.2736466389054135
+  },
+  {
+    "study": "confirmation",
+    "instance": "intermediate",
+    "solver": "stm-random",
+    "seed": 303,
+    "budget": 10000,
+    "checkpoint": 10000,
+    "best_fitness": -1.2736466389054135
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 1,
+    "best_fitness": -1.0749553837001784
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 100,
+    "best_fitness": -1.2617489589530042
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 1000,
+    "best_fitness": -1.4937537180249851
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 2000,
+    "best_fitness": -1.5544318857822725
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 5000,
+    "best_fitness": -1.675788221296847
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6853063652587745
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 25000,
+    "best_fitness": -1.6853063652587745
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 50000,
+    "best_fitness": -1.6853063652587745
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 1,
+    "best_fitness": -1.0868530636525877
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 100,
+    "best_fitness": -1.2165377751338489
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 1000,
+    "best_fitness": -1.5032718619869125
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 2000,
+    "best_fitness": -1.5663295657346819
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 5000,
+    "best_fitness": -1.6389054134443783
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6389054134443783
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 25000,
+    "best_fitness": -1.6389054134443783
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 50000,
+    "best_fitness": -1.710291493158834
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 1,
+    "best_fitness": -1.0035693039857227
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 100,
+    "best_fitness": -1.1463414634146343
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 1000,
+    "best_fitness": -1.4318857822724569
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 2000,
+    "best_fitness": -1.530636525877454
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 5000,
+    "best_fitness": -1.6174895895300416
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 10000,
+    "best_fitness": -1.6745984533016063
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 25000,
+    "best_fitness": -1.7233789411064842
+  },
+  {
+    "study": "extended-intermediate",
+    "instance": "intermediate",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 50000,
+    "best_fitness": -1.7233789411064842
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 1,
+    "best_fitness": -0.8619869125520523
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 100,
+    "best_fitness": -0.966686496133254
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 1000,
+    "best_fitness": -1.1725163593099346
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2581796549672815
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 5000,
+    "best_fitness": -1.3093396787626412
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3533610945865555
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 25000,
+    "best_fitness": -1.3533610945865555
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 404,
+    "budget": 50000,
+    "checkpoint": 50000,
+    "best_fitness": -1.3533610945865555
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 1,
+    "best_fitness": -0.8905413444378346
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 100,
+    "best_fitness": -1.0130874479476502
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 1000,
+    "best_fitness": -1.2070196311719215
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2736466389054133
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 5000,
+    "best_fitness": -1.331945270672219
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 10000,
+    "best_fitness": -1.3569303985722783
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 25000,
+    "best_fitness": -1.3569303985722783
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 505,
+    "budget": 50000,
+    "checkpoint": 50000,
+    "best_fitness": -1.3723973825104105
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 1,
+    "best_fitness": -0.7822724568709103
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 100,
+    "best_fitness": -0.93575252825699
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 1000,
+    "best_fitness": -1.1546698393813206
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 2000,
+    "best_fitness": -1.2284354550862582
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 5000,
+    "best_fitness": -1.3200475907198097
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 10000,
+    "best_fitness": -1.330755502676978
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 25000,
+    "best_fitness": -1.330755502676978
+  },
+  {
+    "study": "extended-hard",
+    "instance": "hard",
+    "solver": "stm-local",
+    "seed": 606,
+    "budget": 50000,
+    "checkpoint": 50000,
+    "best_fitness": -1.330755502676978
+  }
+]
